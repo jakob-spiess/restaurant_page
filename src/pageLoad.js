@@ -18,6 +18,7 @@ function pageLoad() {
 
 
     const content = document.getElementById('content');
+    content.innerHTML = "";
     content.appendChild(h1);
     content.appendChild(h2);
     content.appendChild(p);
