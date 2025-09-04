@@ -1,3 +1,3 @@
-import { render } from "./render.js";
+import { pageLoad } from "./pageLoad";
 
-console.log(render);
+pageLoad();
