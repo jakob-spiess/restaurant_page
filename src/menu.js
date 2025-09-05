@@ -1,7 +1,9 @@
 // maybe import some pictures here for the individual items
+import "./menuStyle.css";
 
 function showMenu() {
     const outerMostDiv = document.createElement('div');
+    outerMostDiv.classList.add('outerDiv');
 
     const burgerDiv = document.createElement('div');
     const burgerTitle = document.createElement('h3');
@@ -41,6 +43,9 @@ function showMenu() {
     const content = document.getElementById('content');
     content.innerHTML = "";
     content.appendChild(outerMostDiv);
+
+    const body = document.querySelector('body');
+    body.classList.add('menuBody');
 }
 
 export { showMenu };

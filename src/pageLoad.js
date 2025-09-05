@@ -1,6 +1,9 @@
 import krustyKrab from "../assets/The_Krusty_Krab.png";
 
 function pageLoad() {
+    const body = document.querySelector('body');
+    body.classList.remove('menuBody');
+
     const h1 = document.createElement('h1');
     const h1text = document.createTextNode('Welcome to the Krusty Krab!');
     h1.appendChild((h1text));
